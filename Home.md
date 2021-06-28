@@ -1,1 +1,1 @@
-Welcome to the jamout wiki!
+Welcome to the JamOut wiki!
