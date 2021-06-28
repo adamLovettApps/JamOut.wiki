@@ -14,6 +14,8 @@
   * Group members can RSVP to events.
   * Group members can remove RSVPs to events.
   * Group members can see who has RSVPd to events.
+  * Group members can see their upcoming events.
+  * Group members can see their past events.
 * Calendar
   * Group members can view the group calendar.
   * Group events will be added to the calendar.
@@ -23,4 +25,5 @@
   * Users can specify a search radius from their location for their group searches.
 * Categories
   * Groups can specify the genres of music the group is interested in playing.
-
+* Recordings
+   * Groups can upload recording of their jam sessions to add to the event page.
