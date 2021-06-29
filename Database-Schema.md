@@ -63,3 +63,10 @@
 | userIdTo       | int       | foreign key, not null |
 | userIdFrom     | int       | foreign key, not null |
 | message        | string    | not null              |
+
+# likes
+| Column Name | Data Type | Constraints           |
+| ----------- | --------- | --------------------- |
+| id          | int       | primary key, not null |
+| userId      | int       | foreign key, not null |
+| userId2     | int       | foreign key, not null |
