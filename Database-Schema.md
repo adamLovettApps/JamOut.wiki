@@ -7,7 +7,7 @@
 | username       | string    | unique, not null      |
 | hashedPassword | string    | not null              |
 | email          | string    | unique, not null      |
-| profilePhoto   | string    |                       |
+| profilePhoto   | string    | not null              |
 | city           | string    | not null              |
 | state          | string    | not null              |
 | zip            | int       | not null              |
