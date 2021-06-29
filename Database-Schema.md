@@ -12,6 +12,7 @@
 | state          | string    | not null              |
 | zip            | int       | not null              |
 | bio            | text      |                       |
+| geo            | geography | not null              |
 
 ## usergenres
 | Column Name | Data Type | Constraints           |
