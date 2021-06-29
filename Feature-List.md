@@ -1,29 +1,23 @@
 # MVP List
 * New Account Creation, Log In, Log Out
   * Users can sign up for an account.
-  * Users can't join groups or RSVP to events without signing in.
+  * Users can't join send messages without signing in.
   * Users are redirected to the landing page on login.
   * Users are redirected to the landing page on logout.
-* Creating and Joining Groups
-  * Logged in users can create groups.
-  * Logged in users can join groups.
-* Events and RSVPS
-  * Group members can create events.
-  * Group members can modify events they have created.
-  * Group members can cancel events they have created.
-  * Group members can RSVP to events.
-  * Group members can remove RSVPs to events.
-  * Group members can see who has RSVPd to events.
-  * Group members can see their upcoming events.
-  * Group members can see their past events.
-* Calendar
-  * Group members can view the group calendar.
-  * Group events will be added to the calendar.
-  * Group members can click through to see events on the calendar.
-* Search by Location and Group Info
-  * Users can search for groups based on group information.
-  * Users can specify a search radius from their location for their group searches.
-* Categories
-  * Groups can specify the genres of music the group is interested in playing.
-* Recordings
-   * Groups can upload recording of their jam sessions to add to the event page.
+* User Profiles
+  * Users can create profiles that include a profile photo, name, location, instruments played, and genres played.
+  * Signed in users can edit any of their profile information.
+  * Signed in users can delete their profiles.
+* Search
+  * Users can search for other users, filtering by genres, instruments, and distance radius from a user supplied zip code.
+* Songs
+  * Signed in users can upload songs to their profiles.
+  * Signed in users can delete songs from their profiles.
+  * Users can play songs on user profiles.
+* Messages
+  * Signed in users can send messages to other users.
+  * Signed in users can edit messages they have sent.
+  * Signed in users can delete messages they have sent.
+* Likes
+  * Signed in users can like other user profiles to save them for later.
+  * Signed in users can unlike user profiles they have liked previously.
