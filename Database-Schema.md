@@ -7,10 +7,11 @@
 | username       | string    | unique, not null      |
 | hashedPassword | string    | not null              |
 | email          | string    | unique, not null      |
-| profilePhoto   | string    | not null              |
+| profilePhoto   | string    |                       |
 | city           | string    | not null              |
 | state          | string    | not null              |
 | zip            | int       | not null              |
+| bio            | text      |                       |
 
 ## usergenres
 | Column Name | Data Type | Constraints           |
