@@ -56,8 +56,10 @@
 | userId2     | int       | foreign key, not null |
 
 # messages
-| Column Name | Data Type | Constraints           |
-| ----------- | --------- | --------------------- |
-| id          | int       | primary key, not null |
-| userId      | int       | foreign key, not null |
-| message     | string    | not null              |
+| Column Name    | Data Type | Constraints           |
+| -----------    | --------- | --------------------- |
+| id             | int       | primary key, not null |
+| conversationId | int       | foreign key, not null |
+| userIdTo       | int       | foreign key, not null |
+| userIdFrom     | int       | foreign key, not null |
+| message        | string    | not null              |
