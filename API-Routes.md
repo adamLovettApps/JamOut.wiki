@@ -25,3 +25,8 @@
 
 # Genres
 * GET /api/genres
+
+# Likes
+* POST /api/likes
+* GET /api/likes/id
+* DELETE /api/likes/id/id
