@@ -1,7 +1,7 @@
 # MVP List
 * New Account Creation, Log In, Log Out
   * Users can sign up for an account.
-  * Users can't join send messages without signing in.
+  * Users can't send messages without signing in.
   * Users are redirected to the landing page on login.
   * Users are redirected to the landing page on logout.
 * User Profiles
