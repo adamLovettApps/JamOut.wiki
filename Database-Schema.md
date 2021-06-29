@@ -46,6 +46,7 @@
 | id          | int       | primary key, not null |
 | userId      | int       | foreign key, not null |
 | song        | string    | not null              |
+| title       | string    | not null              |
 
 # conversations
 | Column Name | Data Type | Constraints           |
